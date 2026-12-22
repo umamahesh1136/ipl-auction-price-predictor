@@ -1,0 +1,16 @@
+{
+  "model": "Gradient Boosting",
+  "params": {
+    "n_estimators": 50,
+    "min_samples_leaf": 10,
+    "max_depth": 2,
+    "learning_rate": 0.01
+  },
+  "n_features": 24,
+  "n_train": 9600,
+  "n_test": 2400,
+  "test_r2": 0.0005856790443781179,
+  "mae": 2.976678565658395,
+  "rmse": 3.646804834981907,
+  "dummy_mae": 2.977885572916667
+}

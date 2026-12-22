@@ -1,0 +1,5 @@
+Model,Metric Score (Test R2),MAE (Cr),Overfitting?,Remarks
+Linear Regression,-0.002,2.98,No,"Simple baseline; learns almost nothing, same error as guessing the average"
+Decision Tree,-1.141,3.975,Yes,Memorises training data; very poor on new players
+Random Forest,-0.031,3.04,Yes,Memorises training data; no better than guessing on test
+Gradient Boosting,-0.014,2.993,Slight,Learns almost nothing; tiny gap between train and test

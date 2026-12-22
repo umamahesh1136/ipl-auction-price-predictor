@@ -1,0 +1,4 @@
+,MAE (Cr),RMSE (Cr),R2
+Predict the average,2.978,3.648,-0.0
+Baseline (Linear Regression),2.98,3.651,-0.002
+Final model (Gradient Boosting),2.977,3.647,0.001
