@@ -76,7 +76,8 @@ R² close to 0 means the model explains almost nothing. Decision Tree and Random
    Your browser opens at `http://localhost:8501`.
 
 ## Live demo
-👉 *(add your Streamlit link here after deploying, e.g. https://your-app-name.streamlit.app)*
+👉 *[](https://ipl-auction-price-predictor.streamlit.app/)*
+<img width="1171" height="741" alt="image" src="https://github.com/user-attachments/assets/92da1fd9-c807-4414-8a69-bc882aa8b6a6" />
 
 ## Tools used
 Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Streamlit, Jupyter Notebook, Git and GitHub.
