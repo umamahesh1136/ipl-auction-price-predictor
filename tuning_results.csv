@@ -1,4 +1,0 @@
-Model,CV R2 before tuning,CV R2 after tuning,Best settings
-Decision Tree,-1.1035,-0.0052,"{'max_depth': 2, 'min_samples_leaf': 100}"
-Random Forest,-0.0579,-0.0029,"{'min_samples_leaf': 30, 'max_features': 'sqrt', 'max_depth': 3}"
-Gradient Boosting,-0.019,-0.0015,"{'n_estimators': 50, 'min_samples_leaf': 10, 'max_depth': 2, 'learning_rate': 0.01}"
