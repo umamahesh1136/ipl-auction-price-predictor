@@ -46,8 +46,13 @@ st.markdown("""
 # ------------------------------------------------------------------ model + settings
 @st.cache_resource
 def load_model():
-    return joblib.load(ROOT / "models" / "model.pkl")
-
+    try:
+        return joblib.load(ROOT / "models" / "model.pkl")
+    except Exception:
+        # The saved file was made with other library versions (common on the cloud).
+        # Train a fresh model here instead, with the libraries installed on this machine.
+        from src.train import build_bundle
+        return build_bundle()
 def load_metrics():
     f = ROOT / "models" / "metrics.json"
     return json.loads(f.read_text()) if f.exists() else {}
