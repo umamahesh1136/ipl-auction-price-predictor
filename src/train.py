@@ -33,13 +33,24 @@ def build_schema(X_train: pd.DataFrame) -> dict:
     return schema
 
 
-def main():
+def fit_pipeline():
+    """Load the data, split it and train the pipeline."""
     df = load_clean_data()
     X, y = df.drop(columns=[TARGET]), df[TARGET]
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-
     pipe = build_pipeline(compute_role_means(X_train))
     pipe.fit(X_train, y_train)
+    return pipe, X_train, X_test, y_train, y_test
+
+
+def build_bundle() -> dict:
+    """Train a fresh model and return it WITHOUT writing files (the app uses this as a fallback)."""
+    pipe, X_train, *_ = fit_pipeline()
+    return {"pipeline": pipe, "schema": build_schema(X_train)}
+
+
+def main():
+    pipe, X_train, X_test, y_train, y_test = fit_pipeline()
 
     pred = pipe.predict(X_test)
     dummy = np.full(len(y_test), y_train.mean())
